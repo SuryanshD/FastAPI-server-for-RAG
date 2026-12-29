@@ -1,0 +1,5 @@
+A rocket moves by throwing mass backwards: burning propellant leaves the nozzle at high speed,
+and the reaction pushes the vehicle forward.
+To stay in low Earth orbit a spacecraft needs a horizontal speed of roughly 7.8 kilometres per
+second; going straight up is not enough, because without that sideways speed it falls back.
+Multi-stage rockets drop empty tanks on the way up, so the remaining stages carry less dead weight.
