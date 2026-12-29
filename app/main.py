@@ -36,6 +36,7 @@ async def lifespan(app: FastAPI) -> AsyncIterator[None]:
 app = FastAPI(
     title="FastAPI server for RAG",
     description="Ingest PDF, DOCX and TXT files into ChromaDB and query them by meaning.",
+    version="0.2.0",
     lifespan=lifespan,
 )
 
